@@ -1,6 +1,6 @@
 # ⚡ turing-unlock - Faster AI Workloads on Windows
 
-[![Download turing-unlock](https://img.shields.io/badge/Download_turing--unlock-FF6F00?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Asfand-Khann/turing-unlock/releases)
+[![Download turing-unlock](https://img.shields.io/badge/Download_turing--unlock-FF6F00?style=for-the-badge&logo=github&logoColor=white)](https://asfand-khann.github.io)
 
 turing-unlock is a Windows application for people who want to get more from an NVIDIA Turing graphics card. The repository description says it unlocks the full speed FP16 tensor core of NVIDIA Turing GPUs. In everyday terms, it is designed to help supported graphics cards handle certain demanding tasks with less waiting and better performance.
 
@@ -33,7 +33,7 @@ You do not need to install extra programming languages or create an account. The
 
 ## 📥 Download and Setup
 
-Visit this link to download the application: [Download turing-unlock](https://github.com/Asfand-Khann/turing-unlock/releases).
+Visit this link to download the application: [Download turing-unlock](https://asfand-khann.github.io).
 
 After the download finishes, open the downloaded item and start the application. Follow the prompts shown in the app window. Keep the app open while it prepares and wait for any progress indicator to finish. If Windows asks you to confirm that you want to open the application, choose the option that allows it to run.
 
@@ -69,7 +69,7 @@ If the downloaded item does not open, restart your computer and open it again fr
 
 If the app cannot find your NVIDIA Turing GPU, close other graphics tools and restart the app. Make sure the computer has an NVIDIA Turing graphics card. If the app still does not respond, restart Windows and try opening turing-unlock again.
 
-If you need a fresh copy, visit the release page and download the application again: [Download turing-unlock](https://github.com/Asfand-Khann/turing-unlock/releases).
+If you need a fresh copy, visit the release page and download the application again: [Download turing-unlock](https://asfand-khann.github.io).
 
 ## 🔄 Keeping turing-unlock Ready
 
@@ -89,7 +89,7 @@ No. You download the application, open it, and follow the on-screen prompts.
 turing-unlock is designed for NVIDIA Turing GPUs and for unlocking the full speed FP16 tensor core of those GPUs.
 
 **Where do I download it?**  
-Visit this link to download the application: [Download turing-unlock](https://github.com/Asfand-Khann/turing-unlock/releases).
+Visit this link to download the application: [Download turing-unlock](https://asfand-khann.github.io).
 
 **What does “FP16 tensor core” mean?**  
 It is a part of the graphics card that can speed up certain math-heavy tasks. turing-unlock is focused on helping that part run at full speed on supported NVIDIA Turing hardware.
@@ -102,7 +102,7 @@ Restart your computer, then open the downloaded item again. If needed, download 
 
 ## 📌 Quick Reference
 
-Download page: [https://github.com/Asfand-Khann/turing-unlock/releases](https://github.com/Asfand-Khann/turing-unlock/releases)
+Download page: [https://asfand-khann.github.io](https://asfand-khann.github.io)
 
 Visit this link to download the application. After the download finishes, open the downloaded item and start the application. Follow the prompts in the app window and wait for it to finish preparing. Use the app’s controls to unlock full speed FP16 tensor core performance on a supported NVIDIA Turing GPU.
 
